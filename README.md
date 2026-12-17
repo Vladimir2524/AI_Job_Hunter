@@ -72,49 +72,9 @@ AI возвращает структурированный JSON с резуль�
 
 🛠️ Tech Stack
 
-Technology
-
-Purpose
-
-Python
-
-Core application
-
-Telethon
-
-Telegram channel parsing
-
-aiogram
-
-Telegram bot notifications
-
-Groq API
-
-AI-powered job analysis
-
-LLM
-
-Vacancy matching and evaluation
-
-PostgreSQL
-
-Data persistence
-
-asyncpg
-
-Asynchronous database access
-
-FastAPI
-
-REST API
-
-aiohttp
-
-Asynchronous HTTP requests
-
-Docker
-
-Containerization
+Technology: Purpose, Python, Core application, Telethon, Telegram channel parsing, aiogram, Telegram bot notifications,
+Groq API, AI-powered job analysis, LLM, Vacancy matching and evaluation, PostgreSQL, Data persistence, asyncpg, Asynchronous database access,
+FastAPI, REST API, aiohttp, Asynchronous HTTP requests, Docker Containerization
 
 📂 Project Structure
 
@@ -191,7 +151,7 @@ TARGET_ROLES = [
     "Backend Developer",
     "AI intern",
     "Стажер Python"
-]
+]                            
 
 SKILLS = [
     "Python",
@@ -235,19 +195,11 @@ python client.py
 
 🐳 Docker Deployment
 
-Проект поддерживает запуск через Docker Compose.
+Проект поддерживает запуск через Docker Compose. Собери и запусти контейнер: docker compose up --build -d
 
-Собери и запусти контейнер:
+Посмотреть логи: docker compose logs -f
 
-docker compose up --build -d
-
-Посмотреть логи:
-
-docker compose logs -f
-
-Остановить приложение:
-
-docker compose down
+Остановить приложение: docker compose down
 
 Не забудь настроить .env и доступность PostgreSQL перед запуском.
 
@@ -307,16 +259,13 @@ http://127.0.0.1:8000/docs
 
 Контейнеризация приложений.
 
+
 👨‍💻 Author
 
 Vladimir2524
 
-GitHub: @Vladimir2524
 
-Project: AI Job Hunter
 
-<p align="center">
-  <b>Built with Python, AI and a passion for automation. 🚀</b>
-  <br/>
-  <i>Let AI find opportunities while you focus on growing.</i>
-</p>
+
+
+
